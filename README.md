@@ -20,7 +20,7 @@ It never registers `exec` or `signal`; the client socket does not allow them.
 - DSH and alarmd run in the same container so `/run/alarmd/client.sock` is reachable;
 - DSH runs as uid 1000, matching `client_gid = 1000` in `/usr/local/etc/alarmd.conf`.
 
-Tested against DSH `0.2.2-rc.5` and alarmd `0.1.0`.
+Tested against DSH `0.2.2-rc.5` and alarmd `0.1.x` (0.1.0/0.1.1).
 
 ## Configuration
 
