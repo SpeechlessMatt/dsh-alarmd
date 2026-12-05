@@ -2,6 +2,7 @@
   "name": "@local/dsh-alarmd",
   "version": "0.1.0",
   "private": true,
+  "license": "Apache-2.0",
   "type": "module",
   "description": "Registers DSH's next scheduled task with alarmd so it runs on time while the device is asleep.",
   "exports": {
@@ -19,6 +20,7 @@
     "cordis.patch.yml",
     "locale/*.json",
     "icon.svg",
-    "README.md"
+    "README.md",
+    "LICENSE"
   ]
 }

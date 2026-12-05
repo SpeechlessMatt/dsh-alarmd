@@ -80,7 +80,9 @@ The client socket only shows jobs owned by uid 1000. For all active jobs, run
 
 ## License
 
-TBD. Add a `LICENSE` (MIT or Apache-2.0 recommended) before publishing.
+Apache License 2.0. See [LICENSE](LICENSE).
+
+Copyright 2026 the dsh-alarmd contributors.
 
 ## Limitations
 
