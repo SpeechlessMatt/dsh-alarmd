@@ -16,6 +16,7 @@ This is a separate project from `alarmd`; alarmd is the service.
 | Task | File |
 |---|---|
 | Verification: mock, live alarmd, end-to-end | `references/verification.md` |
+| Local and GitHub Actions releases | `references/releasing.md` |
 | Roadmap and open-source checklist | `../../TODO.md` |
 
 ## Test

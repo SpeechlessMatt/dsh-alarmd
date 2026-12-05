@@ -6,4 +6,5 @@
 - [ ] Test against newer DSH releases and record the supported range.
 - [ ] Optional plugin detail page / feature image.
 - [x] Apache-2.0 `LICENSE` added.
-- [ ] Add a remote, CI and release notes.
+- [x] GitHub Actions release workflow.
+- [x] GitHub remote added.

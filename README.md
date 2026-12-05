@@ -47,6 +47,15 @@ Build/install `alarmd` first, then install this bundle from the DSH Web UI:
 systemctl --user restart dsh
 ```
 
+## Release
+
+Pushing a `v*` tag triggers [.github/workflows/release.yml](.github/workflows/release.yml),
+which runs the Node checks and attaches `dsh-alarmd-<version>.tar.gz` plus its
+`.sha256` to the GitHub Release.
+
+Local: `VERSION=0.1.0 ./tools/release.sh`. See
+[skills/dsh-alarmd/references/releasing.md](skills/dsh-alarmd/references/releasing.md).
+
 ## Verify
 
 1. `systemctl is-active alarmd` → `active`.
@@ -76,6 +85,7 @@ The client socket only shows jobs owned by uid 1000. For all active jobs, run
 
 - [skills/dsh-alarmd/SKILL.md](skills/dsh-alarmd/SKILL.md) — agent-facing project skill
 - [references/verification.md](skills/dsh-alarmd/references/verification.md) — mock, live alarmd and end-to-end records
+- [references/releasing.md](skills/dsh-alarmd/references/releasing.md) — local and CI release
 - [TODO.md](TODO.md) — roadmap and open-source checklist
 
 ## License
