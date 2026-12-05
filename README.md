@@ -56,6 +56,22 @@ systemctl --user restart dsh
    the scheduled task fires at the wall-clock time.
 4. `journalctl --user -u dsh -n 50` should contain `[dsh-alarmd]` lines.
 
+### Why `alarmctl list` is often just `END`
+
+`LIST` is a snapshot of **active** registrations, not a history. The plugin
+registers a one-shot `notify` job only while DSH has a future deadline; alarmd
+removes it after it fires. So:
+
+- while a future task exists:
+  ```
+  JOB id=a1 kind=at next=... action=notify
+  END
+  ```
+- after the task fires (one-shot): `END`.
+
+The client socket only shows jobs owned by uid 1000. For all active jobs, run
+`sudo alarmctl -s /run/alarmd.sock list`. Completed jobs are not retained.
+
 ## Limitations
 
 - `requestDrive()` is an internal `ScheduleService.runtime` method in DSH
