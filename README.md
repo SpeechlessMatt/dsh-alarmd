@@ -41,7 +41,7 @@ Optional config keys: `socket`, `pollMs`, `reconnectMinMs`, `reconnectMaxMs`.
 
 Build/install `alarmd` first, then install this bundle from the DSH Web UI:
 **Plugins → Add plugin**, choose the `dsh-alarmd` directory (for example
-`/home/edbinmatt/dsh-alarmd`). Restart the DSH user service if the UI asks for it:
+`~/dsh-alarmd`). Restart the DSH user service if the UI asks for it:
 
 ```sh
 systemctl --user restart dsh
@@ -71,6 +71,16 @@ removes it after it fires. So:
 
 The client socket only shows jobs owned by uid 1000. For all active jobs, run
 `sudo alarmctl -s /run/alarmd.sock list`. Completed jobs are not retained.
+
+## Documentation
+
+- [skills/dsh-alarmd/SKILL.md](skills/dsh-alarmd/SKILL.md) — agent-facing project skill
+- [references/verification.md](skills/dsh-alarmd/references/verification.md) — mock, live alarmd and end-to-end records
+- [TODO.md](TODO.md) — roadmap and open-source checklist
+
+## License
+
+TBD. Add a `LICENSE` (MIT or Apache-2.0 recommended) before publishing.
 
 ## Limitations
 

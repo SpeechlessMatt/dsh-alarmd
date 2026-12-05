@@ -21,7 +21,7 @@ Against the running alarmd service (`/run/alarmd/client.sock`):
 
 ## 2026-12-05 — DSH profile installation
 
-- DSH Web UI installed the bundle as `link:/home/edbinmatt/dsh-alarmd`.
+- DSH Web UI installed the bundle as `link:~/dsh-alarmd`.
 - `~/.dsh/profiles/web/package.json` lists `@local/dsh-alarmd` and its bundle.
 - `ss -x` showed an established connection to `/run/alarmd/client.sock`.
 - The plugin was active but logged at DSH `info`, which the default DSH logger
