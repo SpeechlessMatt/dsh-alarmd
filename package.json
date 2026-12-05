@@ -1,7 +1,6 @@
 {
   "name": "@local/dsh-alarmd",
   "version": "0.1.1",
-  "private": true,
   "license": "Apache-2.0",
   "type": "module",
   "description": "Registers DSH's next scheduled task with alarmd so it runs on time while the device is asleep.",
