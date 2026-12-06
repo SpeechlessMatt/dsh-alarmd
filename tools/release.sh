@@ -20,7 +20,7 @@ node test/plugin.test.mjs
 NAME="dsh-alarmd-${VERSION}"
 mkdir -p "$DIST/$NAME"
 cp -a package.json index.js cordis.patch.yml locale icon.svg \
-    README.md LICENSE TODO.md skills "$DIST/$NAME/"
+    README.md README.zh-CN.md LICENSE TODO.md skills "$DIST/$NAME/"
 tar -C "$DIST" -czf "$DIST/${NAME}.tar.gz" "$NAME"
 ( cd "$DIST" && sha256sum "${NAME}.tar.gz" > "${NAME}.tar.gz.sha256" )
 rm -rf "$DIST/$NAME"
