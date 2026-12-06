@@ -2,6 +2,8 @@
 
 [English](README.md) | **简体中文**
 
+> 英文版为权威版本；译本如与英文不一致，以英文为准。
+
 DSH Host 插件：把 `dsh-schedule` 接到
 [`alarmd`](https://github.com/SpeechlessMatt/alarmd)，让 DSH 定时任务在
 Android 容器 suspend 时也能按墙钟时间触发。
